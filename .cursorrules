@@ -1,0 +1,59 @@
+# Cursor Rules for FastMCP 2.0 Official Project
+
+## Project Overview
+This is a FastMCP 2.0 project built according to official documentation from https://github.com/jlowin/fastmcp.
+FastMCP is the standard framework for building MCP (Model Context Protocol) servers and clients.
+
+## Code Style
+- Follow Python PEP 8 conventions
+- Use type hints for all function parameters and return values
+- Write comprehensive docstrings for all functions
+- Use async/await for asynchronous operations
+- Follow FastMCP 2.0 best practices from official documentation
+
+## FastMCP Patterns
+- Use @mcp.tool() for callable functions
+- Use @mcp.resource() for data sources with URI patterns
+- Use @mcp.prompt() for LLM prompt templates
+- Use Context parameter for accessing MCP session capabilities
+- Follow official FastMCP 2.0 documentation patterns exactly
+
+## File Structure
+- Keep server logic in fastmcp_minimal/server.py
+- Use run_server.py for easy startup
+- Maintain clean project structure as per official standards
+
+## Dependencies
+- FastMCP >= 2.5.1 (latest official version)
+- Follow official FastMCP requirements exactly
+- Do not add unnecessary dependencies
+
+## Testing
+- Write tests for all tools, resources, and prompts
+- Use pytest and pytest-asyncio
+- Test both sync and async functions
+- Follow official testing patterns
+
+## Official Documentation Compliance
+- Strictly follow https://github.com/jlowin/fastmcp
+- Reference https://gofastmcp.com for latest patterns
+- Do not deviate from official examples
+- Maintain compatibility with official MCP specification
+
+## Error Handling
+- Use proper exception handling in all functions
+- Provide meaningful error messages
+- Log errors using Context when available
+- Follow official error handling patterns
+
+## Performance
+- Use async/await for I/O operations
+- Implement proper resource cleanup
+- Follow official performance recommendations
+- Optimize for production use
+
+## Security
+- Validate all inputs
+- Use safe file operations
+- Follow official security guidelines
+- Implement proper authentication when needed

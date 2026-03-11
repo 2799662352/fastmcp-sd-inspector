@@ -1,0 +1,11 @@
+# FastMCP 2.0 官方依赖 - 最新版本
+fastmcp>=2.5.1
+Pillow>=10.0.0
+httpx>=0.28.1
+python-dotenv>=1.1.0
+uvicorn>=0.34.0
+starlette>=0.46.0
+
+# 开发和测试依赖
+pytest>=8.3.0
+pytest-asyncio>=0.24.0
